@@ -1,0 +1,237 @@
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 10vh;
+}
+
+.container {
+    flex: 1;
+}
+
+.navbar {
+    height: 5rem;
+    background-color: white !important;
+}
+
+.navbar .container-fluid {
+    background-color: white !important
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #222222 !important;
+    /* to override bootstrap styling with our custom styling */
+}
+
+/* Navbar */
+.navbar {
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass {
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #222222 !important;
+}
+
+/* Footer */
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-socials,
+.f-info-links,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+
+}
+
+/* Cards */
+.listing-card {
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top {
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body {
+    padding: 0 !important;
+}
+
+.card-text p {
+    font-weight: 400 !important;
+}
+
+.listing-link {
+    text-decoration: none;
+}
+
+/* Card Effect */
+.card-img-overlay {
+    opacity: 0;
+}
+
+.card-img-overlay:hover {
+    opacity: 0.1;
+    background-color: white;
+}
+
+/* New Page */
+
+.btn-add {
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/* Edit Page */
+
+.edit-btn {
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/* Edit Page */
+
+.show-img {
+    height: 30vh;
+}
+
+.btns {
+    display: flex;
+}
+
+.show-card {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+/* Map */
+.col-8.offset-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  #map {
+    width: 100%;
+    max-width: 600px; /* Adjust as needed */
+    height: 400px; /* Adjust height as needed */
+  }
+  
+  @media (max-width: 768px) {
+    #map {
+      height: 300px; /* Adjust for medium screens */
+    }
+  }
+  
+  @media (max-width: 576px) {
+    #map {
+      height: 200px; /* Adjust for small screens */
+    }
+  }
+  
+  // footer
+
+  footer {
+    background-color: #f3f3f3; /* Light grey background */
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.f-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.f-info-socials {
+    display: flex;
+    gap: 10px;
+}
+
+.f-info-socials .social-link a {
+    color: #333; /* Dark color for icons */
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.f-info-socials .social-link a:hover {
+    color: #000; /* Slightly darker color on hover */
+}
+
+.f-info-contact p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #333; /* Dark text color */
+}
+
+.f-info-contact a {
+    color: #333;
+    text-decoration: none;
+}
+
+.f-info-contact a:hover {
+    text-decoration: underline;
+}
+
+.f-info-brand, .f-info-links a {
+    color: #333; /* Dark text color */
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.f-info-links a {
+    margin: 0 5px;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+/* Minimal responsive styling */
+@media (min-width: 600px) {
+    .f-info {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+}

@@ -1,0 +1,148 @@
+<style>
+  /* General Navbar Styling */
+.navbar {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #343a40;
+}
+
+.navbar-nav .nav-link {
+    font-size: 1rem;
+    color: #343a40;
+    padding: 0.5rem 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #222222 !important;
+}
+
+.search-inp {
+    width: 200px;
+    transition: width 0.4s ease-in-out;
+}
+
+.search-btn {
+    background-color:  #Fe424d;
+    color: white;
+    border: none;
+    padding: 0 1rem 0 1rem;
+}
+
+.search-btn:hover {
+    background-color:  #Fe424d;
+    color: #fff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .navbar-nav {
+        margin-top: 10px;
+    }
+
+    .search-inp {
+        width: 150px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-nav {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 0.5rem 0;
+    }
+
+    .navbar-nav.ms-auto {
+        margin-top: 10px;
+    }
+
+    .search-inp {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1.25rem;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 0.9rem;
+    }
+
+    .search-inp {
+        width: 100%;
+    }
+
+    .search-btn {
+        width: 100%;
+        padding: 0.75rem;
+    }
+}
+
+
+</style>
+
+<nav class="navbar navbar-expand-lg md-body-light border-bottom sticky-top">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="/listings"><i class="fa-regular fa-compass"></i></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                
+                <a class="nav-link" href="/listings">Explore</a>
+              
+            </div>
+
+
+            <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+               -->
+
+
+              
+                 <div class="navbar-nav ms-auto">
+                   <form class="d-flex" role="search">
+                     <input class="form-control me-2 search-inp" type="search" placeholder="Search destination" id="search-inp" onkeyup="searchFun()">
+                     <button class="btn search-btn" type="submit" id="search-button"><i class="fa-solid fa-magnifying-glass"></i><span>Search</span></button>
+                   </form>
+                 </div>
+                 
+
+                 <!-- <div class="navbar-nav ms-auto">
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2 search-inp" type="search" placeholder="Search destination" id="search-inp" onkeyup="searchFun()">
+                        <button class="btn  search-btn" type="submit"> <i class="fa-solid fa-magnifying-glass"></i> Search</button>
+                      </form>
+                 </div> -->
+
+
+           
+                <div class="navbar-nav ms-auto " >
+                    <a class="nav-link" href="/listings/new">WanderLust your home</a>
+
+                    <%if(!currUser){ %>
+                    <a class="nav-link " href="/signup"><b>Sign up</b></a>
+                    <a class="nav-link" href="/login"><b>Log in</b></a>
+                    <% } %> <% if(currUser) { %>
+                    <a class="nav-link" href="/logout"><b>Log out</b></a>
+      <% } %>
+                </div>
+
+        </div>
+    </div>
+</nav>
